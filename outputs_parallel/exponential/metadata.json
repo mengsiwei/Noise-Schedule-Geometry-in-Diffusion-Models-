@@ -1,0 +1,12 @@
+{
+  "schedule": "exponential",
+  "train_steps": 50000,
+  "timesteps": 1000,
+  "batch_size": 128,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0002,
+  "weight_decay": 0.0001,
+  "dataset": "CIFAR-10",
+  "device": "cuda",
+  "seed": 42
+}

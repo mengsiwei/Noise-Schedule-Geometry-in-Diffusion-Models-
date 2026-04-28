@@ -1,0 +1,6 @@
+{
+  "final_logged_loss": 0.04706260561943054,
+  "final_grad_norm": 0.04003545402455275,
+  "mean_grad_norm_logged": 0.10174430890077514,
+  "bucket_count": 10
+}
